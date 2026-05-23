@@ -1,0 +1,4 @@
+__pycache__/
+downloads/
+playwright-state.json
+.env
